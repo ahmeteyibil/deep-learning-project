@@ -1,0 +1,4 @@
+Model,Ön-Eğitim (Pretrained),Toplam Parametre,Parametre (M),Epoch,Başlangıç LR
+CustomCNN,Yok (Sıfırdan),"1,208,047",1.21,25,0.001
+MobileNetV2,ImageNet-1K,"2,243,087",2.24,15,0.0003
+ResNet50,ImageNet-1K,"23,538,767",23.54,15,0.0002

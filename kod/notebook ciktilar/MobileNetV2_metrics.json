@@ -1,0 +1,16 @@
+{
+  "model": "MobileNetV2",
+  "pretrained": true,
+  "params_M": 2.24,
+  "checkpoint_MB": 8.79,
+  "best_epoch": 12,
+  "epochs_ran": 15,
+  "train_time_min": 11.56,
+  "inference_ms_per_img": 1.825,
+  "val_best_macro_f1": 0.9977,
+  "test_accuracy": 0.9966,
+  "test_macro_precision": 0.9956,
+  "test_macro_recall": 0.9964,
+  "test_macro_f1": 0.996,
+  "test_weighted_f1": 0.9966
+}
