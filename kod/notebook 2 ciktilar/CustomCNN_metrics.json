@@ -1,0 +1,16 @@
+{
+  "model": "CustomCNN",
+  "pretrained": false,
+  "params_M": 1.21,
+  "checkpoint_MB": 4.63,
+  "best_epoch": 25,
+  "epochs_ran": 25,
+  "train_time_min": 26.07,
+  "inference_ms_per_img": 16.773,
+  "val_best_macro_f1": 0.9893,
+  "test_accuracy": 0.9898,
+  "test_macro_precision": 0.9884,
+  "test_macro_recall": 0.9902,
+  "test_macro_f1": 0.9892,
+  "test_weighted_f1": 0.9898
+}

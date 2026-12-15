@@ -1,0 +1,16 @@
+{
+  "model": "ResNet50",
+  "pretrained": true,
+  "params_M": 23.54,
+  "checkpoint_MB": 90.1,
+  "best_epoch": 14,
+  "epochs_ran": 15,
+  "train_time_min": 17.67,
+  "inference_ms_per_img": 1.97,
+  "val_best_macro_f1": 0.9996,
+  "test_accuracy": 0.9966,
+  "test_macro_precision": 0.9973,
+  "test_macro_recall": 0.9968,
+  "test_macro_f1": 0.997,
+  "test_weighted_f1": 0.9966
+}

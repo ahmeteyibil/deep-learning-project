@@ -1,0 +1,4 @@
+model,pretrained,params_M,checkpoint_MB,best_epoch,epochs_ran,train_time_min,inference_ms_per_img,val_best_macro_f1,test_accuracy,test_macro_precision,test_macro_recall,test_macro_f1,test_weighted_f1
+MobileNetV2,True,2.24,8.79,11,15,11.32,1.74,0.997,0.9981,0.9968,0.9979,0.9973,0.9981
+ResNet50,True,23.54,90.1,14,15,17.67,1.97,0.9996,0.9966,0.9973,0.9968,0.997,0.9966
+CustomCNN,False,1.21,4.63,25,25,26.07,16.773,0.9893,0.9898,0.9884,0.9902,0.9892,0.9898

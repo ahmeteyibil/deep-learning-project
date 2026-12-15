@@ -1,0 +1,60 @@
+{
+  "dataset": "PlantVillage (15 Sınıf, 3 Bitki Türü)",
+  "total_images": 20638,
+  "split_counts": {
+    "train": 16510,
+    "val": 2064,
+    "test": 2064
+  },
+  "best_model": "MobileNetV2",
+  "models": [
+    {
+      "model": "CustomCNN",
+      "pretrained": false,
+      "params_M": 1.21,
+      "checkpoint_MB": 4.63,
+      "best_epoch": 25,
+      "epochs_ran": 25,
+      "train_time_min": 26.07,
+      "inference_ms_per_img": 16.773,
+      "val_best_macro_f1": 0.9893,
+      "test_accuracy": 0.9898,
+      "test_macro_precision": 0.9884,
+      "test_macro_recall": 0.9902,
+      "test_macro_f1": 0.9892,
+      "test_weighted_f1": 0.9898
+    },
+    {
+      "model": "MobileNetV2",
+      "pretrained": true,
+      "params_M": 2.24,
+      "checkpoint_MB": 8.79,
+      "best_epoch": 11,
+      "epochs_ran": 15,
+      "train_time_min": 11.32,
+      "inference_ms_per_img": 1.74,
+      "val_best_macro_f1": 0.997,
+      "test_accuracy": 0.9981,
+      "test_macro_precision": 0.9968,
+      "test_macro_recall": 0.9979,
+      "test_macro_f1": 0.9973,
+      "test_weighted_f1": 0.9981
+    },
+    {
+      "model": "ResNet50",
+      "pretrained": true,
+      "params_M": 23.54,
+      "checkpoint_MB": 90.1,
+      "best_epoch": 14,
+      "epochs_ran": 15,
+      "train_time_min": 17.67,
+      "inference_ms_per_img": 1.97,
+      "val_best_macro_f1": 0.9996,
+      "test_accuracy": 0.9966,
+      "test_macro_precision": 0.9973,
+      "test_macro_recall": 0.9968,
+      "test_macro_f1": 0.997,
+      "test_weighted_f1": 0.9966
+    }
+  ]
+}
