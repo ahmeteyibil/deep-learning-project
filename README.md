@@ -210,7 +210,7 @@ Teknik raporda deneylerin; veri keşfi ve bölünme, model eğitimi/hata analizi
 
 | İsim | Öğrenci numarası |
 |---|---|
-| İhsan Enes ÇELEB | 24120205007 |
+| İhsan Enes Çelebi | 24120205007 |
 | Ebubekir Kartal | 24120205055 |
 | Ahmet EYİBİL | 24120205057 |
 
